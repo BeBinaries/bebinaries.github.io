@@ -1,6 +1,485 @@
----
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajnish Kumar Robin — Site Reliability Engineer</title>
+  <meta
+    name="description"
+    content="Rajnish Kumar Robin is a Computer Scientist 1 (SRE) at Adobe in Bengaluru, building resilient cloud infrastructure, Kubernetes platforms, and LLM-driven operational automation."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/taste/font.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to content</a>
 
-layout: home
----
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Rajnish Kumar Robin</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#career">Career</a>
+        <a href="#stack">Stack</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Toggle navigation menu"
+      >
+        Menu
+      </button>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#work">Work</a>
+      <a href="#career">Career</a>
+      <a href="#stack">Stack</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Computer Scientist 1 (SRE) · Adobe · Bengaluru</span>
+          </div>
+
+          <h1 class="ts-title hero-title">
+            Cloud reliability &amp; LLM operations.
+          </h1>
+
+          <p class="hero-lead">
+            Site Reliability Engineer with 6+ years of experience building scalable AWS &amp;
+            Kubernetes infrastructure, centralized observability, and AI-assisted incident
+            triage that cut recovery time and infrastructure spend.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">Explore selected work</a>
+            <a class="btn btn-outline" href="mailto:rajnish.robin@gmail.com">rajnish.robin@gmail.com</a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="assets/images/hero-systems.jpg"
+            alt="Minimalist architectural sculpture of matte charcoal and brushed aluminum blocks connected by a burnt-copper bridge"
+            width="1280"
+            height="720"
+          />
+          <figcaption class="media-caption">
+            <span>Adobe SRE · 6+ Years Production Systems</span>
+            <span class="mono" id="ist-clock">Bengaluru, IN</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- IMPACT STRIP -->
+    <section class="impact-band" aria-label="Key verified outcomes">
+      <div class="container impact-grid">
+        <div class="impact-item">
+          <span class="impact-num ts-title">100×</span>
+          <span class="impact-label">Scale load simulation &amp; resiliency certification at Adobe</span>
+        </div>
+        <div class="impact-item">
+          <span class="impact-num ts-title">v1.16 → v1.24</span>
+          <span class="impact-label">Kubernetes modernization to AWS EKS at Bigbasket.com</span>
+        </div>
+        <div class="impact-item">
+          <span class="impact-num ts-title">50+</span>
+          <span class="impact-label">Custom Python &amp; Shell scripts automating core platform ops</span>
+        </div>
+        <div class="impact-item">
+          <span class="impact-num ts-title">90%</span>
+          <span class="impact-label">Record-management time reduction via custom ERP &amp; Android app</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-tag">Selected Engineering Work</p>
+            <h2 class="ts-title section-title">Flagship systems &amp; production case studies</h2>
+          </div>
+        </div>
+
+        <!-- Two Visual Flagships -->
+        <div class="flagship-grid">
+          <article class="flagship-card is-dark">
+            <div class="flagship-img">
+              <img
+                src="assets/images/ai-triage.jpg"
+                alt="Editorial architectural study of dark-slate vertical fins and a terracotta focal block representing automated alert triage"
+                loading="lazy"
+              />
+            </div>
+            <div class="flagship-body">
+              <div class="flagship-meta">
+                <span>Adobe · 2024–Present</span>
+                <span class="pill-copper">AIOps &amp; MTTR</span>
+              </div>
+              <h3 class="ts-title">Alert Analysis AI Agent</h3>
+              <p>
+                Built an LLM-powered alert analysis system that automates incident triage and
+                recommends proactive remediation, measurably reducing mean time to resolution (MTTR)
+                across production services.
+              </p>
+              <p class="tech-line mono">
+                LangGraph · OpenAI · MCP · LlamaIndex (RAG) · Prometheus · Alertmanager
+              </p>
+            </div>
+          </article>
+
+          <article class="flagship-card">
+            <div class="flagship-img">
+              <img
+                src="assets/images/cloud-eks.jpg"
+                alt="Modular ivory ceramic and brushed-steel blocks arranged on deep slate representing Kubernetes cluster migration"
+                loading="lazy"
+              />
+            </div>
+            <div class="flagship-body">
+              <div class="flagship-meta">
+                <span>Bigbasket.com · 2021–2023</span>
+                <span class="pill-sage">Platform &amp; Security</span>
+              </div>
+              <h3 class="ts-title">AWS EKS Migration &amp; PEM Rotation</h3>
+              <p>
+                Migrated self-managed Kubernetes clusters to AWS EKS (v1.16 → v1.24), offloading
+                control-plane management and boosting developer velocity. Automated PEM key rotation
+                with AWS Secrets Manager and Lambda for continuous compliance.
+              </p>
+              <p class="tech-line mono">
+                AWS EKS · Terraform · Helm · Secrets Manager · Lambda · Jenkins (JJB)
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Filterable Complete Project Ledger -->
+        <div class="ledger-wrap">
+          <div class="ledger-head">
+            <h3 class="ts-title">All key initiatives</h3>
+            <div class="filter-bar" role="group" aria-label="Filter initiatives by organization">
+              <button type="button" class="filter-btn is-active" data-filter="all">All (7)</button>
+              <button type="button" class="filter-btn" data-filter="adobe">Adobe (4)</button>
+              <button type="button" class="filter-btn" data-filter="bigbasket">Bigbasket (2)</button>
+              <button type="button" class="filter-btn" data-filter="early">Earlier (1)</button>
+            </div>
+          </div>
+
+          <div class="ledger-grid" id="ledger-grid">
+            <article class="ledger-card" data-company="adobe">
+              <div class="ledger-top">
+                <span class="ledger-org">Adobe · 2024–Present</span>
+                <span class="ledger-cat">AIOps</span>
+              </div>
+              <h4>Alert Analysis AI Agent</h4>
+              <p>LLM-powered alert triage and proactive remediation system reducing MTTR.</p>
+              <span class="ledger-stack mono">LangGraph · MCP · LlamaIndex · Prometheus</span>
+            </article>
+
+            <article class="ledger-card" data-company="adobe">
+              <div class="ledger-top">
+                <span class="ledger-org">Adobe · 2024–Present</span>
+                <span class="ledger-cat">Kubernetes</span>
+              </div>
+              <h4>Predictive Pod Scaling</h4>
+              <p>Traffic-pattern-based predictive scaling improving spike availability while cutting over-provisioning.</p>
+              <span class="ledger-stack mono">Kubernetes (CRDs, HPA) · Prometheus · Go · Python</span>
+            </article>
+
+            <article class="ledger-card" data-company="adobe">
+              <div class="ledger-top">
+                <span class="ledger-org">Adobe · 2024–Present</span>
+                <span class="ledger-cat">100× Scale</span>
+              </div>
+              <h4>Resiliency Certification Platform</h4>
+              <p>Automated end-to-end load simulation, telemetry analysis, and reporting at 100× scale.</p>
+              <span class="ledger-stack mono">K6 · Grafana · Python · CI/CD</span>
+            </article>
+
+            <article class="ledger-card" data-company="adobe">
+              <div class="ledger-top">
+                <span class="ledger-org">Adobe · 2024–Present</span>
+                <span class="ledger-cat">Efficiency</span>
+              </div>
+              <h4>Caching &amp; Cost Optimization</h4>
+              <p>Improved service reliability and lowered cloud spend via optimized caching and resource management.</p>
+              <span class="ledger-stack mono">AWS · Kubernetes · Observability</span>
+            </article>
+
+            <article class="ledger-card" data-company="bigbasket">
+              <div class="ledger-top">
+                <span class="ledger-org">Bigbasket.com · 2021–2023</span>
+                <span class="ledger-cat">Cloud Infra</span>
+              </div>
+              <h4>Kubernetes to AWS EKS &amp; PEM Rotation</h4>
+              <p>EKS v1.16 → v1.24 migration plus automated Secrets Manager + Lambda key rotation.</p>
+              <span class="ledger-stack mono">AWS EKS · Terraform · Secrets Manager · Lambda</span>
+            </article>
+
+            <article class="ledger-card" data-company="bigbasket">
+              <div class="ledger-top">
+                <span class="ledger-org">Bigbasket.com · 2019–2023</span>
+                <span class="ledger-cat">Observability</span>
+              </div>
+              <h4>EFK Logging Stack &amp; Core Automation</h4>
+              <p>Centralized EFK logging across monolith and K8s, plus Kafka, Zookeeper, New Relic, and 50+ scripts.</p>
+              <span class="ledger-stack mono">Elasticsearch · Fluentbit · Kibana · Kafka · Python</span>
+            </article>
+
+            <article class="ledger-card" data-company="early">
+              <div class="ledger-top">
+                <span class="ledger-org">Paavni Organic · 2018</span>
+                <span class="ledger-cat">ERP &amp; Mobile</span>
+              </div>
+              <h4>Agri-Business ERP &amp; Android App</h4>
+              <p>System architecture, workflow models, and Android app cutting record-management time by 90%.</p>
+              <span class="ledger-stack mono">System Architecture · Workflows · Android</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="career" class="section section-sand">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-tag">Career Progression</p>
+            <h2 class="ts-title section-title">Six-plus years across SRE, DevOps, and cloud engineering</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="timeline-side">
+              <span class="timeline-date mono">Jan 2024 – Present</span>
+              <span class="timeline-place">Bengaluru, IN</span>
+            </div>
+            <div class="timeline-main">
+              <div class="timeline-title-row">
+                <h3>Adobe</h3>
+                <span class="role-badge">Computer Scientist 1 — SRE</span>
+              </div>
+              <ul>
+                <li>Drove SRE initiatives improving service resiliency and optimizing cloud infrastructure efficiency at scale.</li>
+                <li>Applied LLM-driven automation (Alert Analysis AI Agent) to reduce incident response time and enable predictive operations.</li>
+                <li>Built predictive pod scaling and a 100× scale Resiliency Certification Platform.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-side">
+              <span class="timeline-date mono">Jul 2019 – Dec 2023</span>
+              <span class="timeline-place">Bengaluru, IN · 4 yrs 6 mos</span>
+            </div>
+            <div class="timeline-main">
+              <div class="timeline-title-row">
+                <h3>Bigbasket.com</h3>
+                <span class="role-badge">Sr. DevOps Engineer</span>
+              </div>
+              <div class="progression-strip mono">
+                <span>SDE Test (Jul 2019)</span>
+                <span>→</span>
+                <span>SDE DevOps 1 (Apr 2021)</span>
+                <span>→</span>
+                <span>DevOps Engineer 2 (Sep 2021)</span>
+                <span>→</span>
+                <span>Sr. DevOps Engineer (Jun 2023)</span>
+              </div>
+              <ul>
+                <li>Migrated Kubernetes to AWS EKS (v1.16 → v1.24) and automated PEM key rotation via AWS Secrets Manager and Lambda.</li>
+                <li>Automated cloud infrastructure provisioning, platform onboarding, and Jenkins CI/CD pipelines, reducing overall infra spend.</li>
+                <li>Implemented centralized EFK logging and automated Kafka, Zookeeper, New Relic APM, and 50+ Python/Shell scripts.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-side">
+              <span class="timeline-date mono">Jan 2019 – Aug 2019</span>
+              <span class="timeline-place">Bengaluru, IN</span>
+            </div>
+            <div class="timeline-main">
+              <div class="timeline-title-row">
+                <h3>IBM Software Lab</h3>
+                <span class="role-badge">Intern — Hybrid Cloud</span>
+              </div>
+              <ul>
+                <li>Developed a Supply Chain Dashboard using machine learning and cloud analytics to track service performance.</li>
+                <li>Built a vendor/client onboarding tool that streamlines setup and automates follow-ups.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-side">
+              <span class="timeline-date mono">Jan 2018 – Aug 2018</span>
+              <span class="timeline-place">India</span>
+            </div>
+            <div class="timeline-main">
+              <div class="timeline-title-row">
+                <h3>NIIT Limited &amp; Paavni Organic</h3>
+                <span class="role-badge">Intern &amp; Freelance Engineer</span>
+              </div>
+              <ul>
+                <li>Software Developer Internship at NIIT Limited (Jun – Aug 2018).</li>
+                <li>Built system architecture, workflow models, and Android ERP app for Paavni Organic (Jan – Jul 2018), reducing record-management time by 90%.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL STACK -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-tag">Technical Proficiency</p>
+            <h2 class="ts-title section-title">Production stack &amp; AI tooling</h2>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card accent-copper">
+            <h3>Cloud &amp; Orchestration</h3>
+            <p>
+              AWS (EKS, EC2, S3, RDS, DynamoDB, SQS, IAM/SSO, Secrets Manager, VPC, Direct Connect,
+              PrivateLink), Kubernetes (CRDs, Admission Controllers, Ingress, CNI), Terraform,
+              CloudFormation, Ansible, Helm, DNS
+            </p>
+          </div>
+
+          <div class="stack-card accent-sage">
+            <h3>Observability &amp; Load</h3>
+            <p>
+              Grafana, Prometheus, Alertmanager, ELK (Elasticsearch, Logstash, Kibana, Filebeat,
+              Auditbeat, Fluentbit), Loki, Promtail, New Relic APM, K6
+            </p>
+          </div>
+
+          <div class="stack-card accent-slate">
+            <h3>AI &amp; LLM Systems</h3>
+            <p>
+              LangGraph, OpenAI, MCP, Ollama, LangChain, LlamaIndex (RAG), Hugging Face, Pinecone
+            </p>
+          </div>
+
+          <div class="stack-card accent-slate">
+            <h3>Data &amp; Streaming</h3>
+            <p>Kafka, Zookeeper, Aerospike, NFS</p>
+          </div>
+
+          <div class="stack-card accent-copper">
+            <h3>Languages &amp; CI/CD</h3>
+            <p>Go, Python, Shell, Jenkins (JJB, CI/CD)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section section-sand">
+      <div class="container edu-layout">
+        <div>
+          <p class="section-tag">Academic Foundation</p>
+          <h2 class="ts-title section-title">Education &amp; credentials</h2>
+        </div>
+
+        <div class="edu-cards">
+          <div class="edu-card">
+            <span class="mono edu-year">2021 – 2023</span>
+            <h3>BITS Pilani</h3>
+            <p>M.Tech in Data Science &amp; Engineering · CGPA: 7.14</p>
+          </div>
+
+          <div class="edu-card">
+            <span class="mono edu-year">2015 – 2019</span>
+            <h3>NIIT University, Neemrana</h3>
+            <p>B.Tech in Computer Science · CGPA: 8.22</p>
+          </div>
+
+          <div class="edu-card">
+            <span class="mono edu-year">Certifications &amp; Languages</span>
+            <h3>Continuous Learning</h3>
+            <p>Neural Networks and Deep Learning · Graph Theory and Algorithm · Core Java and Python</p>
+            <p class="lang-note">Languages: English, Hindi (Native)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-lead">
+        <p class="footer-kicker">Contact</p>
+        <h2 class="ts-title">Let’s talk systems, reliability, or applied AI operations.</h2>
+        <div class="footer-cta-row">
+          <a class="btn btn-copper" href="mailto:rajnish.robin@gmail.com">Send an email</a>
+          <button type="button" class="btn btn-ghost copy-btn" data-copy="rajnish.robin@gmail.com">
+            Copy email
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-details">
+        <div class="detail-row">
+          <span class="mono detail-label">Email</span>
+          <a href="mailto:rajnish.robin@gmail.com">rajnish.robin@gmail.com</a>
+        </div>
+        <div class="detail-row">
+          <span class="mono detail-label">Phone</span>
+          <a href="tel:+917073627463">+91 07073627463</a>
+        </div>
+        <div class="detail-row">
+          <span class="mono detail-label">Profiles</span>
+          <div class="detail-links">
+            <a href="https://www.linkedin.com/in/rajnishkrobin/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/BeBinaries" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://bebinaries.github.io/" target="_blank" rel="noopener noreferrer">bebinaries.github.io</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom mono">
+      <span>© <span id="year">2026</span> Rajnish Kumar Robin</span>
+      <span>Bengaluru, Karnataka, India</span>
+    </div>
+  </footer>
+</body>
+</html>
